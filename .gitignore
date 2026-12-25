@@ -1,0 +1,41 @@
+# Unreal Engine generated output
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.pdb
+*.log
+
+# Build / packaging output and local archives
+ArchivedBuilds/
+PackagedBuilds/
+*.zip
+*.7z
+*.rar
+
+# IDE / compiler / local caches
+*.VC.opendb
+*.ipdb
+*.iobj
+*.tlog
+*.obj
+*.o
+*.pch
+*.idb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.tmp
+*.cache
+.idea/
+.vscode/
+.vsconfig
